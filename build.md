@@ -9,3 +9,6 @@ Patches: crimera/piko/patches-3.12.0.mpp
 [Changelog](https://github.com/crimera/piko/releases/tag/v3.12.0)
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.6.3-all.jar    
+
+Skipped:  
+Patches: crimera/piko/patches-3.12.0.mpp    
