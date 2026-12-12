@@ -1,14 +1,11 @@
-Twitter: 12.48.1-prod.01  
+Twitter: 12.50.0-prod.01  
 
 Install [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 
 [morphed](https://github.com/NECOtype/morphed)
   
-Patches: crimera/piko/patches-3.12.0.mpp  
-[Changelog](https://github.com/crimera/piko/releases/tag/v3.12.0)
+Patches: crimera/piko/patches-3.13.0-dev.1.mpp  
+[Changelog](https://github.com/crimera/piko/releases/tag/v3.13.0-dev.1)
 
-CLI: MorpheApp/morphe-cli/morphe-desktop-2.6.3-all.jar    
-
-Skipped:  
-Patches: crimera/piko/patches-3.12.0.mpp    
+CLI: MorpheApp/morphe-cli/morphe-desktop-2.7.0-all.jar    
