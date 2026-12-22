@@ -5,7 +5,7 @@ Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and
 
 [morphed](https://github.com/NECOtype/morphed)
   
-Patches: crimera/piko/patches-3.13.0-dev.3.mpp  
-[Changelog](https://github.com/crimera/piko/releases/tag/v3.13.0-dev.3)
+Patches: crimera/piko/patches-3.13.0-dev.4.mpp  
+[Changelog](https://github.com/crimera/piko/releases/tag/v3.13.0-dev.4)
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar    
